@@ -1,0 +1,349 @@
+<!doctype html>
+<html class="font-body">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Akif Rahmani Research Institute | Academic Research & Writing Services</title>
+    <meta name="description" content="Premium academic research, writing, hadith takhrij, and translation services in Bhagalpur with scholarly rigor and confidentiality." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Akif Rahmani Research Institute | Academic Research & Writing Services" />
+    <meta property="og:description" content="8+ years of excellence in academic research, writing, hadith takhrij, and multilingual translation services." />
+    <meta property="og:url" content="https://example.com/" />
+    <meta property="og:image" content="https://example.com/og-image.jpg" />
+    <meta name="theme-color" content="#0b4d2c" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&family=Noto+Naskh+Arabic:wght@500;700&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script defer src="./js/i18n.js"></script>
+    <script defer src="./js/app.js"></script>
+  </head>
+  <body class="font-body">
+    <div id="languageModal" class="lang-modal" aria-hidden="true">
+      <div class="lang-modal__backdrop"></div>
+      <div class="lang-modal__panel">
+        <div class="lang-modal__card">
+          <div class="lang-modal__header">
+            <p class="chip" data-i18n="common.badge">Scholarly • Reliable • Confidential</p>
+            <h2 class="mt-3 text-2xl sm:text-3xl section-title font-serif" data-default="Select Your Language / भाषा चुनें / زبان منتخب کریں / اختر اللغة">Select Your Language / भाषा चुनें / زبان منتخب کریں / اختر اللغة</h2>
+            <p class="mt-2 section-text" data-i18n="modal.subtitle">You can change language anytime from the navbar.</p>
+          </div>
+          <div class="lang-modal__grid">
+            <button class="lang-option" data-lang="en" type="button" onclick="selectLanguage('en')">English</button>
+            <button class="lang-option" data-lang="roman" type="button" onclick="selectLanguage('roman')">English Roman</button>
+            <button class="lang-option" data-lang="hi" type="button" onclick="selectLanguage('hi')">हिंदी</button>
+            <button class="lang-option font-ar" data-lang="ur" type="button" onclick="selectLanguage('ur')">اردو</button>
+            <button class="lang-option font-ar" data-lang="ar" type="button" onclick="selectLanguage('ar')">العربية</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <header id="site-navbar" class="navbar sticky top-0 z-50">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="h-16 flex items-center justify-between gap-3">
+          <a href="#home" class="flex items-center gap-3">
+            <div class="h-10 w-10 rounded-xl border border-emerald-900/15 bg-emerald-900/10 flex items-center justify-center font-serif font-bold text-emerald-900">AR</div>
+            <div class="hidden md:block">
+              <p class="text-slate-900 font-serif font-bold leading-tight" data-i18n="brand.name">Akif Rahmani Research Institute</p>
+              <p class="text-xs text-slate-700" data-i18n="brand.tag">Academic Research & Writing Services</p>
+            </div>
+          </a>
+
+          <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-800">
+            <a class="hover:text-emerald-900" data-nav-link href="#home" data-i18n="nav.home">Home</a>
+            <a class="hover:text-emerald-900" data-nav-link href="#about" data-i18n="nav.about">About</a>
+            <a class="hover:text-emerald-900" data-nav-link href="#services" data-i18n="nav.services">Services</a>
+            <a class="hover:text-emerald-900" data-nav-link href="#achievements" data-i18n="nav.experience">Experience</a>
+            <a class="hover:text-emerald-900" data-nav-link href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+            <a class="hover:text-emerald-900" data-nav-link href="#testimonials" data-i18n="nav.testimonials">Testimonials</a>
+            <a class="hover:text-emerald-900" data-nav-link href="#contact" data-i18n="nav.contact">Contact</a>
+          </nav>
+
+          <div class="flex items-center gap-2">
+            <label for="lang-switcher" class="hidden sm:block text-sm text-slate-800 font-semibold" data-i18n="nav.language" data-default="Language">Language</label>
+            <select id="lang-switcher" class="field language-select !w-[140px] !py-2 !px-3 text-sm" data-lang-switcher aria-label="Language switcher">
+              <option value="en">English</option>
+              <option value="roman">English Roman</option>
+              <option value="hi">हिंदी</option>
+              <option value="ur">اردو</option>
+              <option value="ar">العربية</option>
+            </select>
+            <button id="nav-toggle" class="lg:hidden h-10 w-10 border border-slate-300 rounded-lg bg-white text-slate-900" aria-expanded="false" aria-label="Toggle menu" type="button">☰</button>
+          </div>
+        </div>
+        <div id="nav-panel" class="hidden lg:hidden pb-4">
+          <div class="card p-4 grid gap-2 font-semibold text-slate-900">
+            <a data-nav-link href="#home" data-i18n="nav.home">Home</a>
+            <a data-nav-link href="#about" data-i18n="nav.about">About</a>
+            <a data-nav-link href="#services" data-i18n="nav.services">Services</a>
+            <a data-nav-link href="#achievements" data-i18n="nav.experience">Experience</a>
+            <a data-nav-link href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+            <a data-nav-link href="#testimonials" data-i18n="nav.testimonials">Testimonials</a>
+            <a data-nav-link href="#contact" data-i18n="nav.contact">Contact</a>
+            <div class="mt-2 border-t border-slate-200 pt-3">
+              <label for="lang-switcher-mobile" class="block text-sm font-semibold text-slate-900" data-i18n="nav.language" data-default="Language">Language</label>
+              <select id="lang-switcher-mobile" class="field language-select mt-2 !w-full !py-2.5 !px-3 text-sm" data-lang-switcher aria-label="Mobile language switcher">
+                <option value="en">English</option>
+                <option value="roman">English Roman</option>
+                <option value="hi">हिंदी</option>
+                <option value="ur">اردو</option>
+                <option value="ar">العربية</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="mx-auto max-w-7xl px-4 sm:px-6 pt-10 sm:pt-16 pb-14">
+        <div class="grid lg:grid-cols-2 gap-8 items-center">
+          <div class="reveal">
+            <p class="chip" data-i18n="common.badge">Scholarly • Reliable • Confidential</p>
+            <h1 class="mt-4 text-4xl sm:text-5xl lg:text-6xl section-title font-serif" data-i18n="hero.title">Akif Rahmani Research Institute</h1>
+            <p class="mt-3 text-base sm:text-lg font-bold text-emerald-900" data-i18n="hero.experience_line">8+ Years of Academic Excellence</p>
+            <p class="mt-4 text-lg sm:text-xl font-semibold text-slate-900" data-i18n="hero.subtitle">Academic Research, Writing & Translation Excellence</p>
+            <p class="mt-4 section-text max-w-2xl" data-i18n="hero.text"></p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip" data-i18n="hero.badge_1">8+ Years Experience</span>
+              <span class="chip" data-i18n="hero.badge_2">50+ Projects Completed</span>
+            </div>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#contact" class="btn btn-primary" data-i18n="hero.cta_contact">Contact Now</a>
+              <a href="#portfolio" class="btn btn-outline" data-i18n="hero.cta_work">View Work</a>
+              <a href="#contact" class="btn btn-outline" data-i18n="hero.cta_request">Request Work</a>
+            </div>
+          </div>
+          <div class="reveal">
+            <div class="card p-6 sm:p-8">
+              <h2 class="section-title text-2xl font-serif" data-i18n="hero.card_title">Trusted Academic Partner</h2>
+              <p class="mt-3 section-text" data-i18n="hero.card_text"></p>
+              <ul class="mt-4 space-y-2 text-slate-900 font-medium">
+                <li data-i18n="hero.point_1">Research & Academic Writing</li>
+                <li data-i18n="hero.point_2">Hadith Takhrij</li>
+                <li data-i18n="hero.point_3">Urdu ↔ Hindi Translation</li>
+                <li data-i18n="hero.point_4">Religious & Intellectual Research</li>
+                <li data-i18n="hero.point_5">تصنیف و تالیف • تخریجِ احادیث • علمی دیانت</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="trust" class="mx-auto max-w-7xl px-4 sm:px-6 py-6">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <article class="card p-5 reveal">
+            <p class="counter" data-counter="8">0</p>
+            <p class="mt-1 text-slate-900 font-semibold" data-i18n="trust.t1">Years Experience</p>
+          </article>
+          <article class="card p-5 reveal">
+            <p class="counter" data-counter="50">0</p>
+            <p class="mt-1 text-slate-900 font-semibold" data-i18n="trust.t2">Completed Projects</p>
+          </article>
+          <article class="card p-5 reveal">
+            <p class="counter" data-counter="120">0</p>
+            <p class="mt-1 text-slate-900 font-semibold" data-i18n="trust.t3">Research Articles & Notes</p>
+          </article>
+          <article class="card p-5 reveal">
+            <p class="counter" data-counter="70">0</p>
+            <p class="mt-1 text-slate-900 font-semibold" data-i18n="trust.t4">Translation Assignments</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="mx-auto max-w-7xl px-4 sm:px-6 py-10">
+        <div class="reveal max-w-4xl">
+          <p class="chip" data-i18n="about.kicker">About</p>
+          <h2 class="mt-3 section-title text-3xl sm:text-4xl font-serif" data-i18n="about.title">Research with Discipline, Writing with Clarity</h2>
+          <p class="mt-4 section-text" data-i18n-html="about.text_html" data-default="With over 8 years of experience in academic research, writing, and translation, I specialize in producing authentic, well-referenced, and scholarly content. My work includes <strong>تصنیف و تالیف</strong>, <strong>تخریجِ احادیث</strong>, <strong>تحقیق</strong>, and <strong>ترجمہ</strong> across Urdu, Hindi, and Arabic.">With over 8 years of experience in academic research, writing, and translation, I specialize in producing authentic, well-referenced, and scholarly content. My work includes <strong>تصنیف و تالیف</strong>, <strong>تخریجِ احادیث</strong>, <strong>تحقیق</strong>, and <strong>ترجمہ</strong> across Urdu, Hindi, and Arabic.</p>
+          <div class="mt-6 grid sm:grid-cols-2 gap-4 reveal">
+            <div class="card p-5">
+            <h3 class="section-title text-xl font-serif" data-i18n="about.mission_title" data-default="Mission">Mission</h3>
+            <p class="mt-2 section-text" data-i18n-html="about.mission_text" data-default="To provide authentic, well-researched, and scholarly content.">To provide authentic, well-researched, and scholarly content.</p>
+            </div>
+            <div class="card p-5">
+              <h3 class="section-title text-xl font-serif" data-i18n="about.vision_title" data-default="Vision">Vision</h3>
+              <p class="mt-2 section-text" data-i18n-html="about.vision_text" data-default="To contribute to meaningful academic and Islamic research.">To contribute to meaningful academic and Islamic research.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="mx-auto max-w-7xl px-4 sm:px-6 pb-6">
+        <div class="mini-cta reveal">
+          <p class="text-slate-900 font-semibold" data-i18n="section_cta.about_text">Need authentic research guidance for your topic?</p>
+          <div class="flex gap-2"><a href="#contact" class="btn btn-primary" data-i18n="cta.contact">Contact Now</a><a href="#contact" class="btn btn-outline" data-i18n="cta.request">Request Work</a></div>
+        </div>
+      </section>
+
+      <section id="services" class="mx-auto max-w-7xl px-4 sm:px-6 py-10">
+        <div class="reveal">
+          <p class="chip" data-i18n="services.kicker">Services</p>
+          <h2 class="mt-3 section-title text-3xl sm:text-4xl font-serif" data-i18n="services.title">Professional Services</h2>
+        </div>
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <article class="card p-5 reveal"><div class="icon-badge">📘</div><h3 class="mt-3 section-title text-xl font-serif" data-i18n="services.s1_title" data-default="Academic Research &amp; Writing">Academic Research &amp; Writing</h3><p class="mt-2 section-text" data-i18n="services.s1_desc" data-default="High-quality, referenced academic research and writing for serious scholarly and institutional requirements.">High-quality, referenced academic research and writing for serious scholarly and institutional requirements.</p></article>
+          <article class="card p-5 reveal"><div class="icon-badge">📜</div><h3 class="mt-3 section-title text-xl font-serif" data-i18n="services.s2_title" data-default="Hadith Takhrij">Hadith Takhrij</h3><p class="mt-2 section-text" data-i18n="services.s2_desc" data-default="Authentic verification of Hadith sources with proper references and structured documentation.">Authentic verification of Hadith sources with proper references and structured documentation.</p></article>
+          <article class="card p-5 reveal"><div class="icon-badge">🌐</div><h3 class="mt-3 section-title text-xl font-serif" data-i18n="services.s3_title" data-default="Urdu ↔ Hindi ↔ Arabic Translation">Urdu ↔ Hindi ↔ Arabic Translation</h3><p class="mt-2 section-text" data-i18n="services.s3_desc" data-default="Accurate and meaningful translation that preserves context, terminology, and scholarly tone.">Accurate and meaningful translation that preserves context, terminology, and scholarly tone.</p></article>
+          <article class="card p-5 reveal"><div class="icon-badge">🧠</div><h3 class="mt-3 section-title text-xl font-serif" data-i18n="services.s4_title" data-default="Religious &amp; Intellectual Research">Religious &amp; Intellectual Research</h3><p class="mt-2 section-text" data-i18n="services.s4_desc" data-default="Deep Islamic and scholarly research with analytical structure and reliable source support.">Deep Islamic and scholarly research with analytical structure and reliable source support.</p></article>
+        </div>
+      </section>
+      <section class="mx-auto max-w-7xl px-4 sm:px-6 pb-6">
+        <div class="mini-cta reveal">
+          <p class="text-slate-900 font-semibold" data-i18n="section_cta.services_text">Discuss your service scope and get a professional plan.</p>
+          <div class="flex gap-2"><a href="#contact" class="btn btn-primary" data-i18n="cta.contact">Contact Now</a><a href="#contact" class="btn btn-outline" data-i18n="cta.request">Request Work</a></div>
+        </div>
+      </section>
+
+      <section id="achievements" class="mx-auto max-w-7xl px-4 sm:px-6 py-12">
+        <div class="card p-6 sm:p-8 reveal">
+          <p class="chip" data-i18n="experience.kicker">Experience & Achievements</p>
+          <h2 class="mt-3 section-title text-3xl sm:text-4xl font-serif" data-i18n="experience.title">Years of Trusted Scholarly Work</h2>
+          <div class="mt-7 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="border border-slate-200 rounded-xl p-4 bg-white"><p class="counter" data-counter="8">0</p><p class="mt-1 text-slate-900 font-semibold" data-i18n="experience.c1_label"></p></div>
+            <div class="border border-slate-200 rounded-xl p-4 bg-white"><p class="counter" data-counter="50">0</p><p class="mt-1 text-slate-900 font-semibold" data-i18n="experience.c2_label"></p></div>
+            <div class="border border-slate-200 rounded-xl p-4 bg-white"><p class="counter" data-counter="120">0</p><p class="mt-1 text-slate-900 font-semibold" data-i18n="experience.c3_label"></p></div>
+            <div class="border border-slate-200 rounded-xl p-4 bg-white"><p class="counter" data-counter="70">0</p><p class="mt-1 text-slate-900 font-semibold" data-i18n="experience.c4_label"></p></div>
+          </div>
+          <p class="mt-5 section-text" data-i18n="experience.note"></p>
+        </div>
+      </section>
+
+      <section id="portfolio" class="mx-auto max-w-7xl px-4 sm:px-6 py-10">
+        <div class="reveal">
+          <p class="chip" data-i18n="portfolio.kicker">Portfolio / Publications</p>
+          <h2 class="mt-3 section-title text-3xl sm:text-4xl font-serif" data-i18n="portfolio.title">Selected Work</h2>
+        </div>
+        <div class="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <article class="card p-5 reveal"><span class="chip" data-i18n="portfolio.p1_tag" data-default="Urdu">Urdu</span><h3 class="mt-3 section-title text-xl font-serif" data-i18n="portfolio.p1_title" data-default="Hadith Verification Project">Hadith Verification Project</h3><p class="mt-2 section-text" data-i18n="portfolio.p1_desc" data-default="Comprehensive hadith source tracing with authentic references and scholarly-grade documentation.">Comprehensive hadith source tracing with authentic references and scholarly-grade documentation.</p></article>
+          <article class="card p-5 reveal"><span class="chip" data-i18n="portfolio.p2_tag" data-default="Arabic">Arabic</span><h3 class="mt-3 section-title text-xl font-serif" data-i18n="portfolio.p2_title" data-default="Islamic Research Paper">Islamic Research Paper</h3><p class="mt-2 section-text" data-i18n="portfolio.p2_desc" data-default="A structured Islamic research paper developed with deep references and analytical clarity.">A structured Islamic research paper developed with deep references and analytical clarity.</p></article>
+          <article class="card p-5 reveal"><span class="chip" data-i18n="portfolio.p3_tag" data-default="Hindi">Hindi</span><h3 class="mt-3 section-title text-xl font-serif" data-i18n="portfolio.p3_title" data-default="Urdu-Hindi Translation Work">Urdu-Hindi Translation Work</h3><p class="mt-2 section-text" data-i18n="portfolio.p3_desc" data-default="Context-sensitive translation preserving meaning and tone for educational and scholarly text.">Context-sensitive translation preserving meaning and tone for educational and scholarly text.</p></article>
+          <article class="card p-5 reveal"><span class="chip" data-i18n="portfolio.p4_tag" data-default="Arabic">Arabic</span><h3 class="mt-3 section-title text-xl font-serif" data-i18n="portfolio.p4_title" data-default="Arabic Content Translation">Arabic Content Translation</h3><p class="mt-2 section-text" data-i18n="portfolio.p4_desc" data-default="Professional translation for Arabic manuscripts and research material with terminological precision.">Professional translation for Arabic manuscripts and research material with terminological precision.</p></article>
+          <article class="card p-5 reveal"><span class="chip" data-i18n="portfolio.p5_tag" data-default="Urdu">Urdu</span><h3 class="mt-3 section-title text-xl font-serif" data-i18n="portfolio.p5_title" data-default="Religious Research Notes">Religious Research Notes</h3><p class="mt-2 section-text" data-i18n="portfolio.p5_desc" data-default="Source-backed notes and arguments for religious and intellectual discussion work.">Source-backed notes and arguments for religious and intellectual discussion work.</p></article>
+          <article class="card p-5 reveal"><span class="chip" data-i18n="portfolio.p6_tag" data-default="Hindi">Hindi</span><h3 class="mt-3 section-title text-xl font-serif" data-i18n="portfolio.p6_title" data-default="Academic Commentary Draft">Academic Commentary Draft</h3><p class="mt-2 section-text" data-i18n="portfolio.p6_desc" data-default="Editorial and commentary drafting for scholarly projects requiring polished language and structure.">Editorial and commentary drafting for scholarly projects requiring polished language and structure.</p></article>
+        </div>
+      </section>
+      <section class="mx-auto max-w-7xl px-4 sm:px-6 pb-6">
+        <div class="mini-cta reveal">
+          <p class="text-slate-900 font-semibold" data-i18n="section_cta.portfolio_text">Like this quality? Let’s build your next scholarly project.</p>
+          <div class="flex gap-2"><a href="#contact" class="btn btn-primary" data-i18n="cta.contact">Contact Now</a><a href="#contact" class="btn btn-outline" data-i18n="cta.request">Request Work</a></div>
+        </div>
+      </section>
+
+      <section id="why" class="mx-auto max-w-7xl px-4 sm:px-6 py-10">
+        <div class="reveal">
+          <p class="chip" data-i18n="why.kicker">Why Choose Me</p>
+          <h2 class="mt-3 section-title text-3xl sm:text-4xl font-serif" data-i18n="why.title">Quality You Can Trust</h2>
+        </div>
+        <div class="mt-8 grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="card p-5 reveal"><div class="icon-badge">✅</div><h3 class="mt-3 section-title text-lg font-serif" data-i18n="why.w1_title" data-default="Authentic &amp; Referenced Research">Authentic &amp; Referenced Research</h3><p class="mt-2 section-text" data-i18n="why.w1_desc" data-default="Every project is grounded in authentic references and strong scholarly methodology.">Every project is grounded in authentic references and strong scholarly methodology.</p></div>
+          <div class="card p-5 reveal"><div class="icon-badge">🏅</div><h3 class="mt-3 section-title text-lg font-serif" data-i18n="why.w2_title" data-default="8+ Years Experience">8+ Years Experience</h3><p class="mt-2 section-text" data-i18n="why.w2_desc" data-default="Consistent academic work across research, writing, translation, and hadith verification.">Consistent academic work across research, writing, translation, and hadith verification.</p></div>
+          <div class="card p-5 reveal"><div class="icon-badge">🈯</div><h3 class="mt-3 section-title text-lg font-serif" data-i18n="why.w3_title" data-default="Multi-language Expertise">Multi-language Expertise</h3><p class="mt-2 section-text" data-i18n="why.w3_desc" data-default="Professional command of Urdu, Hindi, and Arabic in academic and religious contexts.">Professional command of Urdu, Hindi, and Arabic in academic and religious contexts.</p></div>
+          <div class="card p-5 reveal"><div class="icon-badge">🕋</div><h3 class="mt-3 section-title text-lg font-serif" data-i18n="why.w4_title" data-default="Trusted Scholarly Approach">Trusted Scholarly Approach</h3><p class="mt-2 section-text" data-i18n="why.w4_desc" data-default="Client-focused, ethical, and reliable delivery with serious attention to quality.">Client-focused, ethical, and reliable delivery with serious attention to quality.</p></div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="mx-auto max-w-7xl px-4 sm:px-6 py-10">
+        <div class="reveal">
+          <p class="chip" data-i18n="testimonials.kicker">Testimonials</p>
+          <h2 class="mt-3 section-title text-3xl sm:text-4xl font-serif" data-i18n="testimonials.title">What Clients Say</h2>
+        </div>
+        <div class="mt-7 grid md:grid-cols-3 gap-5 reveal">
+          <article class="card p-6"><p class="text-slate-900 text-base font-semibold leading-relaxed" data-i18n="testimonials.t1_quote" data-default="Highly professional and authentic work.">Highly professional and authentic work.</p><p class="mt-4 section-text font-semibold" data-i18n="testimonials.t1_name" data-default="Academic Client">Academic Client</p></article>
+          <article class="card p-6"><p class="text-slate-900 text-base font-semibold leading-relaxed" data-i18n="testimonials.t2_quote" data-default="Excellent translation and research quality.">Excellent translation and research quality.</p><p class="mt-4 section-text font-semibold" data-i18n="testimonials.t2_name" data-default="Research Scholar">Research Scholar</p></article>
+          <article class="card p-6"><p class="text-slate-900 text-base font-semibold leading-relaxed" data-i18n="testimonials.t3_quote" data-default="Very reliable and knowledgeable.">Very reliable and knowledgeable.</p><p class="mt-4 section-text font-semibold" data-i18n="testimonials.t3_name" data-default="Publishing Coordinator">Publishing Coordinator</p></article>
+        </div>
+      </section>
+
+      <section id="cta" class="mx-auto max-w-7xl px-4 sm:px-6 py-12">
+        <div class="grid md:grid-cols-3 gap-5">
+          <article class="card p-6 reveal">
+            <h3 class="section-title text-2xl font-serif" data-i18n="cta.c1_title">Need Authentic Research Work?</h3>
+            <p class="mt-2 section-text" data-i18n="cta.c1_text"></p>
+            <div class="mt-4 flex gap-2"><a href="#contact" class="btn btn-primary" data-i18n="cta.contact">Contact Now</a><a href="#contact" class="btn btn-outline" data-i18n="cta.request">Request Work</a></div>
+          </article>
+          <article class="card p-6 reveal">
+            <h3 class="section-title text-2xl font-serif" data-i18n="cta.c2_title">Get Professional Translation Today</h3>
+            <p class="mt-2 section-text" data-i18n="cta.c2_text"></p>
+            <div class="mt-4 flex gap-2"><a href="#contact" class="btn btn-primary" data-i18n="cta.contact">Contact Now</a><a href="#contact" class="btn btn-outline" data-i18n="cta.request">Request Work</a></div>
+          </article>
+          <article class="card p-6 reveal">
+            <h3 class="section-title text-2xl font-serif" data-i18n="cta.c3_title">Work With a Trusted Scholar</h3>
+            <p class="mt-2 section-text" data-i18n="cta.c3_text"></p>
+            <div class="mt-4 flex gap-2"><a href="#contact" class="btn btn-primary" data-i18n="cta.contact">Contact Now</a><a href="#contact" class="btn btn-outline" data-i18n="cta.request">Request Work</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="mx-auto max-w-7xl px-4 sm:px-6 py-12">
+        <div class="reveal">
+          <p class="chip" data-i18n="contact.kicker">Contact</p>
+          <h2 class="mt-3 section-title text-3xl sm:text-4xl font-serif" data-i18n="contact.title">Start Your Project</h2>
+        </div>
+        <div class="mt-8 grid lg:grid-cols-5 gap-6">
+          <div class="lg:col-span-2 space-y-4 reveal">
+            <div class="card p-5"><h3 class="section-title text-xl font-serif" data-i18n="contact.address_label" data-default="Address">Address</h3><p class="mt-2 section-text contact-text" data-i18n="contact.address_value">Ahmad Khani, Puraini, Bhagalpur – 812001, Bihar, India</p></div>
+            <div class="card p-5"><h3 class="section-title text-xl font-serif" data-i18n="contact.phone_label" data-default="Phone">Phone</h3><p class="mt-2 text-slate-900 font-semibold"><a class="contact-link" href="tel:+919542922028" data-i18n="contact.phone_value">+91 9542922028</a></p></div>
+          </div>
+          <div class="lg:col-span-3 reveal">
+            <div class="card p-5">
+              <h3 class="section-title text-2xl font-serif" data-i18n="contact.form_title"></h3>
+              <form class="mt-4 grid sm:grid-cols-2 gap-4" action="javascript:void(0)">
+                <div><label class="font-semibold text-slate-900" data-i18n="contact.name_label"></label><input class="field mt-2" type="text" data-i18n-placeholder="contact.name_ph" data-default="Your name" placeholder="Your name" /></div>
+                <div><label class="font-semibold text-slate-900" data-i18n="contact.email_label"></label><input class="field mt-2" type="email" data-i18n-placeholder="contact.email_ph" data-default="you@example.com" placeholder="you@example.com" /></div>
+                <div class="sm:col-span-2"><label class="font-semibold text-slate-900" data-i18n="contact.message_label"></label><textarea class="field mt-2 min-h-[130px]" data-i18n-placeholder="contact.message_ph" data-default="Share your requirements, language, and timeline." placeholder="Share your requirements, language, and timeline."></textarea></div>
+                <div class="sm:col-span-2 flex justify-between items-center gap-3"><p class="text-sm text-slate-700" data-i18n="contact.note"></p><button class="btn btn-primary" type="button" data-i18n="contact.send">Send Message</button></div>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="mt-6 card overflow-hidden reveal">
+          <iframe class="w-full h-[320px] sm:h-[400px]" title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Ahmad%20Khani%20Puraini%20Bhagalpur%20812001%20Bihar%20India&output=embed"></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mt-10">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 py-10">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-7">
+          <div>
+            <p class="font-serif text-xl text-white" data-i18n="footer.col1_title">Akif Rahmani Research Institute</p>
+            <p class="mt-2 muted" data-i18n="footer.col1_text">Academic Research & Writing Services</p>
+          </div>
+          <div>
+            <p class="font-semibold text-white" data-i18n="footer.col2_title">Quick Links</p>
+            <div class="mt-3 flex flex-col gap-2 text-sm">
+              <a href="#home" class="muted hover:text-white" data-i18n="nav.home">Home</a>
+              <a href="#about" class="muted hover:text-white" data-i18n="nav.about">About</a>
+              <a href="#services" class="muted hover:text-white" data-i18n="nav.services">Services</a>
+              <a href="#contact" class="muted hover:text-white" data-i18n="nav.contact">Contact</a>
+            </div>
+          </div>
+          <div>
+            <p class="font-semibold text-white" data-i18n="footer.col3_title">Services</p>
+            <div class="mt-3 flex flex-col gap-2 text-sm">
+              <p class="muted" data-i18n="footer.s1">Research</p>
+              <p class="muted" data-i18n="footer.s2">Translation</p>
+              <p class="muted" data-i18n="footer.s3">Hadith Takhrij</p>
+            </div>
+          </div>
+          <div>
+            <p class="font-semibold text-white" data-i18n="footer.col4_title">Contact</p>
+            <div class="mt-3 text-sm muted">
+              <p data-i18n="contact.address_value"></p>
+              <p class="mt-2"><a class="text-white" href="tel:+919542922028" data-i18n="contact.phone_value"></a></p>
+            </div>
+          </div>
+        </div>
+        <p class="mt-8 text-sm muted border-t border-slate-700 pt-4" data-i18n="footer.copy"></p>
+      </div>
+    </footer>
+
+    <div class="floating-actions" aria-label="Quick contact actions">
+      <a href="#contact" class="fab fab-contact" data-i18n="floating.contact">Contact</a>
+      <a href="https://wa.me/919542922028" target="_blank" rel="noreferrer" class="fab fab-whatsapp" data-i18n="floating.whatsapp">WhatsApp</a>
+    </div>
+  </body>
+</html>
+

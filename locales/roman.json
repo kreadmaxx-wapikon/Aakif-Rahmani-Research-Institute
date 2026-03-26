@@ -1,0 +1,170 @@
+{
+  "modal": {
+    "title": "Select Your Language",
+    "subtitle": "Aap navbar se language kabhi bhi change kar sakte hain."
+  },
+  "brand": {
+    "name": "Akif Rahmani Research Institute",
+    "tag": "Academic Research & Writing Services"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "experience": "Experience",
+    "portfolio": "Portfolio",
+    "testimonials": "Testimonials",
+    "contact": "Contact",
+    "language": "Language"
+  },
+  "common": {
+    "badge": "Scholarly • Reliable • Confidential"
+  },
+  "hero": {
+    "title": "Akif Rahmani Research Institute",
+    "subtitle": "8+ Years of Excellence in Academic Research, Writing & Translation",
+    "experience_line": "8+ Years of Academic Excellence",
+    "badge_1": "8+ Years Experience",
+    "badge_2": "50+ Projects Completed",
+    "text": "Yeh ek premium scholarly service hai jo researchers, institutions, aur serious clients ke liye authentic research, clear writing, aur reliable translation support provide karti hai.",
+    "cta_contact": "Contact Now",
+    "cta_work": "View Work",
+    "cta_request": "Request Work",
+    "card_title": "Trusted Academic Partner",
+    "card_text": "Hum strong references, ethical standards, aur full confidentiality ke saath high-quality kaam deliver karte hain.",
+    "point_1": "Academic Research & Writing",
+    "point_2": "Hadith Takhrij",
+    "point_3": "Urdu ↔ Hindi ↔ Arabic Translation",
+    "point_4": "Religious & Intellectual Research",
+    "point_5": "تصنیف و تالیف • تخریجِ احادیث • علمی دیانت"
+  },
+  "trust": {
+    "t1": "Years Experience",
+    "t2": "Completed Projects",
+    "t3": "Research Articles & Notes",
+    "t4": "Translation Assignments"
+  },
+  "about": {
+    "kicker": "About",
+    "title": "Research with Discipline, Writing with Clarity",
+    "text_html": "With over 8 years of experience in academic research, writing, and translation, I specialize in producing authentic, well-referenced, and scholarly content. My work includes <strong>تصنیف و تالیف</strong>, <strong>تخریجِ احادیث</strong>, <strong>تحقیق</strong>, and <strong>ترجمہ</strong> across Urdu, Hindi, and Arabic.",
+    "mission_title": "Mission",
+    "mission_text": "To provide authentic, well-researched, and scholarly content.",
+    "vision_title": "Vision",
+    "vision_text": "To contribute to meaningful academic and Islamic research."
+  },
+  "services": {
+    "kicker": "Services",
+    "title": "Professional Services",
+    "s1_title": "Academic Research & Writing",
+    "s1_desc": "High-quality, referenced academic research and writing for serious scholarly and institutional requirements.",
+    "s2_title": "Hadith Takhrij",
+    "s2_desc": "Authentic verification of Hadith sources with proper references and structured documentation.",
+    "s3_title": "Urdu ↔ Hindi ↔ Arabic Translation",
+    "s3_desc": "Accurate and meaningful translation that preserves context, terminology, and scholarly tone.",
+    "s4_title": "Religious & Intellectual Research",
+    "s4_desc": "Deep Islamic and scholarly research with analytical structure and reliable source support."
+  },
+  "experience": {
+    "kicker": "Experience & Achievements",
+    "title": "Years of Trusted Scholarly Work",
+    "c1_label": "Years Experience",
+    "c2_label": "Completed Projects",
+    "c3_label": "Research Articles Written",
+    "c4_label": "Translation Projects",
+    "note": "8+ years ka focused academic contribution across research writing, hadith referencing, aur multilingual scholarly support."
+  },
+  "portfolio": {
+    "kicker": "Portfolio / Publications",
+    "title": "Selected Work",
+    "p1_tag": "Urdu",
+    "p1_title": "Hadith Verification Project",
+    "p1_desc": "Comprehensive hadith source tracing with authentic references and scholarly-grade documentation.",
+    "p2_tag": "Arabic",
+    "p2_title": "Islamic Research Paper",
+    "p2_desc": "A structured Islamic research paper developed with deep references and analytical clarity.",
+    "p3_tag": "Hindi",
+    "p3_title": "Urdu-Hindi Translation Work",
+    "p3_desc": "Context-sensitive translation preserving meaning and tone for educational and scholarly text.",
+    "p4_tag": "Arabic",
+    "p4_title": "Arabic Content Translation",
+    "p4_desc": "Professional translation for Arabic manuscripts and research material with terminological precision.",
+    "p5_tag": "Urdu",
+    "p5_title": "Religious Research Notes",
+    "p5_desc": "Source-backed notes and arguments for religious and intellectual discussion work.",
+    "p6_tag": "Hindi",
+    "p6_title": "Academic Commentary Draft",
+    "p6_desc": "Editorial and commentary drafting for scholarly projects requiring polished language and structure."
+  },
+  "why": {
+    "kicker": "Why Choose Me",
+    "title": "Quality You Can Trust",
+    "w1_title": "Authentic & Referenced Research",
+    "w1_desc": "Every project is grounded in authentic references and strong scholarly methodology.",
+    "w2_title": "8+ Years Experience",
+    "w2_desc": "Consistent academic work across research, writing, translation, and hadith verification.",
+    "w3_title": "Multi-language Expertise",
+    "w3_desc": "Professional command of Urdu, Hindi, and Arabic in academic and religious contexts.",
+    "w4_title": "Trusted Scholarly Approach",
+    "w4_desc": "Client-focused, ethical, and reliable delivery with serious attention to quality."
+  },
+  "testimonials": {
+    "kicker": "Testimonials",
+    "title": "What Clients Say",
+    "t1_quote": "Highly professional and authentic work.",
+    "t1_name": "Academic Client",
+    "t2_quote": "Excellent translation and research quality.",
+    "t2_name": "Research Scholar",
+    "t3_quote": "Very reliable and knowledgeable.",
+    "t3_name": "Publishing Coordinator"
+  },
+  "cta": {
+    "c1_title": "Need Authentic Research Work?",
+    "c1_text": "Get structured and referenced academic research tailored to your topic and objective.",
+    "c2_title": "Get Professional Translation Today",
+    "c2_text": "Urdu, Hindi, and Arabic translation support with context, precision, and scholarly tone.",
+    "c3_title": "Work With a Trusted Scholar",
+    "c3_text": "Partner with Mufti Akif Rahmani for serious, ethical, and high-impact academic work.",
+    "contact": "Contact Now",
+    "request": "Request Work"
+  },
+  "section_cta": {
+    "about_text": "Need authentic research guidance for your topic?",
+    "services_text": "Discuss your service scope and get a professional plan.",
+    "portfolio_text": "Like this quality? Let’s build your next scholarly project."
+  },
+  "floating": {
+    "contact": "Contact",
+    "whatsapp": "WhatsApp"
+  },
+  "contact": {
+    "kicker": "Contact",
+    "title": "Start Your Project",
+    "address_label": "Address",
+    "address_value": "Ahmad Khani, Puraini, Bhagalpur – 812001, Bihar, India",
+    "phone_label": "Phone",
+    "phone_value": "+91 9542922028",
+    "form_title": "Send a Message",
+    "name_label": "Full Name",
+    "name_ph": "Your name",
+    "email_label": "Email",
+    "email_ph": "you@example.com",
+    "message_label": "Project Details",
+    "message_ph": "Share your requirements, language, and timeline.",
+    "note": "UI-only form (no backend).",
+    "send": "Send Message"
+  },
+  "footer": {
+    "about": "Academic research, writing, takhrij, and translation services with scholarly precision.",
+    "col1_title": "Akif Rahmani Research Institute",
+    "col1_text": "Academic Research & Writing Services",
+    "col2_title": "Quick Links",
+    "col3_title": "Services",
+    "col4_title": "Contact",
+    "s1": "Research",
+    "s2": "Translation",
+    "s3": "Hadith Takhrij",
+    "copy": "© 2026 Akif Rahmani Research Institute. All rights reserved."
+  }
+}
+
